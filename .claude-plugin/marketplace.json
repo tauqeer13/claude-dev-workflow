@@ -1,0 +1,16 @@
+{
+  "name": "claude-dev-workflow",
+  "owner": {
+    "name": "Tauqeer Haider"
+  },
+  "plugins": [
+    {
+      "name": "dev-workflow",
+      "source": "./plugin",
+      "description": "Plain-language tasks planned, built test-first, independently reviewed and committed on the right model for their size; fail-closed safety hooks; 16 on-demand department playbooks."
+    }
+  ],
+  "metadata": {
+    "description": "claude-dev-workflow: a token-lean, test-first, independently reviewed development workflow for Claude Code, with safety hooks and on-demand department playbooks."
+  }
+}

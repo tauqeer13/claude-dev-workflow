@@ -1,0 +1,36 @@
+name: Idea or new department
+description: Propose a change to the workflow, a new department playbook, or a new setup signal.
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - New department playbook
+        - Change to an existing department or signal
+        - Workflow step (plan, build, review, finish, setup, refresh)
+        - Hook (guard, trim, metrics)
+        - Docs
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What goes wrong or costs too much today, with an example from a real project if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: The proposal
+      description: For a department, list when it applies, its checklist (4 to 7 items) and its definition of done.
+    validations:
+      required: true
+  - type: textarea
+    id: cost
+    attributes:
+      label: Token cost
+      description: Does it add anything that loads in every session? (Departments should not.)

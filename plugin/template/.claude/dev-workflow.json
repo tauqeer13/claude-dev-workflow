@@ -1,0 +1,34 @@
+{
+  "profile": "standard",
+  "taskWorkflow": "dev-workflow",
+  "departments": ["engineering"],
+  "checks": {
+    "test": "",
+    "testOne": "",
+    "lint": "",
+    "typecheck": ""
+  },
+  "protectedBranches": ["main", "master"],
+  "allowPushTo": [],
+  "protectedPaths": [],
+  "sensitivePaths": [],
+  "secretFiles": [],
+  "secretAllow": [],
+  "repos": {},
+  "workflowDir": "docs/workflow",
+  "handoffDir": "docs/handoff",
+  "designGate": false,
+  "refreshDays": 30,
+  "trim": { "enabled": true, "maxLines": 60 },
+  "clearNudgeKB": 900,
+  "metrics": true,
+  "budget": { "taskUSD": 0, "noticeAt": 0.8 },
+  "models": {
+    "scout": "haiku",
+    "build": { "straightforward": "sonnet", "standard": "opus", "hard": "opus" },
+    "review": "opus",
+    "crossCheck": "sonnet",
+    "advisor": "opus",
+    "architect": "fable"
+  }
+}

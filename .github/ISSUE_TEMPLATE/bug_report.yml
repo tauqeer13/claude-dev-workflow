@@ -1,0 +1,46 @@
+name: Bug report
+description: Something in the plugin, a hook or a command does not work as documented.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. In a project with .claude/dev-workflow.json ...
+        2. Ask "..."
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Hook or command output
+      description: The relevant lines only (for example a "dev-workflow guard" message). Remove secrets and private paths.
+      render: text
+  - type: input
+    id: plugin
+    attributes:
+      label: Plugin version
+      description: From `claude plugin list`.
+    validations:
+      required: true
+  - type: input
+    id: claude
+    attributes:
+      label: Claude Code version
+      description: From `claude --version`.
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system and shell
+      placeholder: macOS 15, zsh
