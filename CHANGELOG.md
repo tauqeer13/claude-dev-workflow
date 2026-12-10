@@ -6,6 +6,20 @@ All notable changes are listed here. The format follows
 
 ## Unreleased
 
+## 0.4.12 - 2026-12-10
+
+### Added
+- Setup looks for instructions written for older models (check-again lines, reasoning scripts,
+  a reviewer on every step, forced helpers) and for secrets inside instruction files, and checks
+  what a "duplicate" line settles before proposing to cut it.
+- Refresh runs the bundled prompt audit on the plugin itself, and tests a prompt change before
+  and after, at least three runs each, with a cost limit the user agrees to.
+- AI playbook: repeated evaluation runs, ungraded cases are not failures, unattended agents are
+  told which source wins, and limits are visible to the agent.
+
+### Changed
+- A `spike` records its start time, so its time limit can be checked.
+
 ## 0.4.11 - 2026-12-03
 
 ### Fixed

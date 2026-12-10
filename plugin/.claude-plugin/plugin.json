@@ -1,6 +1,6 @@
 {
   "name": "dev-workflow",
-  "version": "0.4.11",
+  "version": "0.4.12",
   "description": "Token-lean development workflow: plan, build (TDD), review, finish, handoff, advise. Hooks act only in projects with .claude/dev-workflow.json, except that the first session creates ~/.claude/dev-workflow/standards.md if it is missing.",
   "author": { "name": "Tauqeer Haider" }
 }

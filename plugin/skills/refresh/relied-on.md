@@ -28,6 +28,8 @@ Documented Claude Code behaviour the plugin and the setup command depend on. Las
 | 20 | `syncClaudeAiSkills: false`, `syncClaudeAiPlugins: false` and `"<name>@synced": false` in `enabledPlugins` stop claude.ai account skills and plugins loading in terminal sessions (measured 2026-11-29: 50,416 to 42,824 tokens at session start in one project); the desktop app can still deliver them | setup stage 1, account settings | settings-reference |
 | 21 | `claude -p ... --output-format json` reports `usage` for the request, so a one-word prompt measures the session-start context | `scripts/session-baseline.sh` | headless, cli-reference |
 | 22 | A `SessionEnd` hook gets `transcript_path`, `session_id` and `cwd`; assistant lines in the transcript carry `message.model` and `message.usage` | metrics | hooks |
+| 23 | `claude plugin eval <path>` runs a plugin's cases (default 3 runs per case, with a no-plugin arm); `--max-cost-usd` caps the spend (checked 2026-12-10 with `--help` on 2.1.341) | refresh | cli-reference |
+| 24 | The bundled `claude-api` skill has a `prompt-audit` subcommand that reports and proposes a diff, and edits only when asked (checked 2026-12-10 on 2.1.341) | refresh | skills |
 
 Not yet checked against the documentation (carried over from the first version of the plugin):
 rows 16 and 17, and the `effort` field's accepted values per model in row 13.

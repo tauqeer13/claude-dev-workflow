@@ -32,7 +32,7 @@ phase produces a separate document for a single task.
 | `dependency` | Adding or upgrading a library or tool | why, and what it replaces | size, licence, maintenance status; breaking changes read from its changelog | files and `Rollback` | the upgrade alone, nothing else | full checks; the app runs | yes | builder, reviewer |
 | `data` | Schema, migration, backfill, anything that changes stored data | full | forward and backward steps | `Rollback`, a dry run on a copy, a backup step | the migration and its reverse | the dry run's output | yes, plus a person: running it on live data is the user's action | builder, reviewer |
 | `hotfix` | Production is broken now | what is broken, for whom | — | the smallest change that stops the harm | on a branch from what is live | the reproduction no longer fails | one person before it ships | builder or main session |
-| `spike` | A question that needs an experiment | the question and a time limit | — | — | throwaway code, never merged | — | — | 0 to 1 |
+| `spike` | A question that needs an experiment | the question and a time limit, with the start time from `date` (check it between experiments; at the limit, stop and write the decision from what is known) | — | — | throwaway code, never merged | — | — | 0 to 1 |
 
 After a `hotfix`, plan a `bug` task for the root cause and its missing test. A `spike` ends in a
 decision line and, if it leads to work, a `feature` task planned from scratch.

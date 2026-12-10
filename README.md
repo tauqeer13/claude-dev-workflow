@@ -76,6 +76,10 @@ Claude Code is powerful out of the box, but on real projects the same problems k
 - **Certification readiness audit** against SOC 2, ISO/IEC 27001 (information security),
   ISO/IEC 42001 (AI management), WCAG (accessibility), OWASP ASVS (application security) and
   SLSA (supply-chain integrity).
+- **Keeps its own instructions current.** Setup and `/dev-workflow:refresh` look for rules written
+  for older models (check-again lines, reasoning scripts, forced helpers) and for secrets in
+  instruction files, and propose changes as diffs. Refresh proposes testing a prompt change
+  before and after, within a cost limit you set.
 - **Works without the plugin, too:** paste [`SETUP_PROMPT.md`](SETUP_PROMPT.md) into any session.
 
 ## How it works
@@ -118,7 +122,9 @@ claude plugin install dev-workflow@claude-dev-workflow
 Check your version with `claude --version`. Restart Claude Code after installing. To update:
 `claude plugin marketplace update claude-dev-workflow`, then
 `claude plugin update dev-workflow@claude-dev-workflow`. To remove:
-`claude plugin uninstall dev-workflow@claude-dev-workflow`.
+`claude plugin uninstall dev-workflow@claude-dev-workflow`. What changed in each version is under
+[Releases](https://github.com/tauqeer13/claude-dev-workflow/releases) and in the
+[changelog](CHANGELOG.md).
 
 **Full install, with the optional working rules** (recommended if you use it every day, and for
 contributors):

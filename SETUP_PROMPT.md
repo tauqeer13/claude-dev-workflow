@@ -170,6 +170,14 @@ List problems, each with evidence and a proposed fix:
   guard setting, or an owner-only action);
 - emphatic wording (capitals, "IMPORTANT", repeated exclamation marks) and lines that nag the
   model to keep going;
+- lines written for older models, which now add cost without better results: "double-check your
+  work" with no named check, "think step by step" or "show your reasoning", a reviewer on every
+  step instead of one on the finished work, and work that must always go to a helper agent.
+  Keep named checks, security reviews and approvals for what cannot be undone;
+- a key, token or password inside an instruction file, skill or agent (report the file and line,
+  never the value; the user rotates it);
+- before proposing to cut a line as a duplicate, check whether it alone says which source wins or
+  what to do when nobody can answer. If so, keep that part, with its reason;
 - an instruction file over 200 lines or about 12 KB, or content Claude would find by reading
   the code;
 - user-level hooks or settings that belong to another project (report only);

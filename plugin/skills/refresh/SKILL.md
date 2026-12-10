@@ -34,6 +34,9 @@ compare it and the bundled commands with `plugins.md` in the setup command's fol
 official plugins or bundled commands, removed ones, and changed item counts. Apply the cost
 rule in that file before recommending any.
 
+For the plugin's own skills and agents, run `/claude-api prompt-audit` on the plugin folder
+(report only) and judge its findings the same way as in step 3.
+
 Then look for the opposite case: something new that would replace a part of this workflow with
 a built-in (a new hook event, a new setting, a bundled command). A built-in that does the same
 job is preferred over the plugin's own version.
@@ -42,7 +45,8 @@ job is preferred over the plugin's own version.
 
 - The project's deny rules, settings keys and hook-related configuration against step 2.
 - The instruction file and rules: run or ask the user to run `/doctor prompt-audit`, and fold
-  in its findings.
+  in its findings. It only reports: judge each finding, since a line that looks repeated may be
+  the only one that settles a conflict.
 - Line counts of the always-loaded instruction files against the last recorded numbers in
   `<workflowDir>/setup/STATUS.md`. Growth is a finding.
 - The plugins enabled for this project against `plugins.md`, and `/usage` by plugin if the
@@ -65,6 +69,11 @@ affects (plugin file or project file), and the diff or the exact edit. Mark each
   and update `relied-on.md`. Otherwise hand the user the diff.
 - New behaviour is tried on one project before it becomes a rule, and a claimed saving is
   measured first.
+- A cut or rewording that could change what an agent does is tested one change at a time, on the
+  same cases before and after, at least three runs each, because one lucky run hides a fault.
+  Compare score and cost. A case the grader could not judge is judged again, not counted as
+  failed. For a plugin, `claude plugin eval` runs the cases. Runs cost usage: give the user the
+  number of runs and a `--max-cost-usd` limit, and ask first. Untested, say so in the proposal.
 
 ## 5. Record
 
