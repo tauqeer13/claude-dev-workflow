@@ -6,6 +6,16 @@ All notable changes are listed here. The format follows
 
 ## Unreleased
 
+## 0.4.13 - 2026-12-11
+
+### Added
+- `/dev-workflow:slop`: runs the static linter from nutlope/hallmark (MIT) over a project's pages
+  and components, reports AI-slop design findings, and fixes the safe ones after approval. It
+  never redesigns a page.
+- The design playbook runs that linter on every page or component a task builds or changes. The
+  linter is copied once to `~/.claude/dev-workflow/hallmark`, not `~/.claude/skills`, so it adds
+  nothing to context and never restyles a page unasked.
+
 ## 0.4.12 - 2026-12-10
 
 ### Added

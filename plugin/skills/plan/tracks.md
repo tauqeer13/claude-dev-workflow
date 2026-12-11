@@ -57,6 +57,7 @@ switch a plugin on from inside a task.
 | Documentation tasks | `engineering` | `documentation` |
 | Building anything visual | `frontend-design` | `frontend-design` |
 | Verify and review of a visual change (the design gate) | `design` | `design-critique` and `accessibility-review` on the screenshots; `design-system` for tokens and components |
+| Slop check of a visual change | none (user-level copy of `nutlope/hallmark`) | `~/.claude/dev-workflow/hallmark/scripts/sloplint.mjs`; `references/gates.md` for what a finding means |
 | User-facing text | `design` | `ux-copy` |
 | Any review | bundled | `/code-review`, `/security-review` alongside the separate reviewer |
 

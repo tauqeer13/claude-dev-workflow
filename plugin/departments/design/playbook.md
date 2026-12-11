@@ -18,6 +18,7 @@ Checklist:
    as findings when the design source says otherwise.
 5. Read every string as a customer would: plain words, one name per thing, errors that say
    what to do next.
+6. Slop linter (`tracks.md`) on changed pages: no `FAIL`. Old pages: `/dev-workflow:slop`.
 
-Done when: the screenshots and the accessibility checks are recorded in the handoff, and the
-design review named in the design gate passed.
+Done when: screenshots and accessibility checks are in the handoff, the slop check is clean and
+the design gate passed.

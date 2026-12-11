@@ -20,6 +20,7 @@ tiers, design gate, lessons and refresh.
 | Day-to-day work, one command | `/dev-workflow:go <ask>`, then `/clear`; with no argument it takes the next task from the open spec |
 | Day-to-day work, step by step | `/dev-workflow:plan <ask>` → `build` → `review` → `finish`, then `/clear` |
 | A feature too large for one task | `/dev-workflow:spec <feature>`, then `plan` with no argument for each task |
+| Find and remove AI-slop design in web pages | `/dev-workflow:slop [path]` (reports first) |
 | Shipping | `/dev-workflow:release [version]` |
 | Pause a task | `/dev-workflow:handoff` |
 | Second opinion | `/dev-workflow:advise <question>` |
